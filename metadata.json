@@ -1,0 +1,8 @@
+{
+  "name": "Gleeful World",
+  "description": "Your World, Your Life, Your Adventure. Live it Gleeful. Created by Jacky Gleeful and presented by Gleeful Studios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
